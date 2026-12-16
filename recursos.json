@@ -7700,22 +7700,6 @@
     ]
   },
   {
-    "Título": "Apuntes sobre uso de Symfony (Framework PHP) de Víctor Ponz",
-    "URL": "https://victorponz.github.io/",
-    "Descripción": "Apuntes sobre uso de Symfony (Framework PHP) de Víctor Ponz",
-    "Autor": "Víctor Ponz",
-    "Github": "",
-    "Twitter": "",
-    "Licencia": "",
-    "Etiquetas": [
-      "DWES-APUNTES-OTROS"
-    ],
-    "FechaPublicacion": "2024-01-22",
-    "Modulos": [
-      "DWES"
-    ]
-  },
-  {
     "Título": "El tresor d'Isadora (Disponible en Catalán, Castellano e Inglés)",
     "URL": "https://tresor.descodifi.cat/",
     "Descripción": "Juego online con retos de programación (disponible en Catalán, Castellano e Inglés)",
@@ -7761,22 +7745,6 @@
     "FechaPublicacion": "2024-01-22",
     "Modulos": [
       "VIDEOJUEGOS"
-    ]
-  },
-  {
-    "Título": "Apuntes sobre programación en Java de Víctor Ponz",
-    "URL": "https://victorponz.github.io/",
-    "Descripción": "Apuntes sobre programación en Java de Víctor Ponz",
-    "Autor": "Víctor Ponz",
-    "Github": "",
-    "Twitter": "",
-    "Licencia": "",
-    "Etiquetas": [
-      "PRG-APUNTES"
-    ],
-    "FechaPublicacion": "2024-01-22",
-    "Modulos": [
-      "PRG"
     ]
   },
   {
@@ -7991,24 +7959,6 @@
     "FechaPublicacion": "2024-01-22",
     "Modulos": [
       "PRG"
-    ]
-  },
-  {
-    "Título": "Crea tu web: Javascript básico",
-    "URL": "https://javascript.espaciolatino.com/",
-    "Descripción": "Crea tu web: Tutorial online de Javascript básico",
-    "Autor": "",
-    "Github": "",
-    "Twitter": "",
-    "Licencia": "",
-    "Etiquetas": [
-      "DWEC-RECURSOS",
-      "LGM-RECURSOS"
-    ],
-    "FechaPublicacion": "2024-01-22",
-    "Modulos": [
-      "DWEC",
-      "LGM"
     ]
   },
   {
@@ -8741,22 +8691,6 @@
     "FechaPublicacion": "2025-08-28",
     "Modulos": [
       "DWES"
-    ]
-  },
-  {
-    "Título": "Apuntes DAW realizado por Manuel Pérez Alfonso",
-    "URL": "https://manu-perez-alfonso.github.io/modulos/01-Servidor/",
-    "Descripción": "Apuntes módulo DAW (Despliegue de Aplicaciones Web) actualizados y realizados por Manuel Pérez Alfonso",
-    "Autor": "Manuel Pérez Alfonso",
-    "Github": "",
-    "Twitter": "",
-    "Licencia": "",
-    "Etiquetas": [
-      "DAW-APUNTES"
-    ],
-    "FechaPublicacion": "2025-08-28",
-    "Modulos": [
-      "DAW"
     ]
   },
   {
@@ -9579,6 +9513,470 @@
       "PAR",
       "RAL",
       "SI"
+    ]
+  },
+  {
+    "Título": "Apuntes de Víctor Ponz — Symfony (DWES) y Java (PRG)",
+    "URL": "https://victorponz.github.io/",
+    "Descripción": "Apuntes de Víctor Ponz sobre Symfony (Framework PHP) para DWES y sobre programación en Java para PRG.",
+    "Autor": "Víctor Ponz",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DWES-APUNTES-OTROS",
+      "PRG-APUNTES"
+    ],
+    "FechaPublicacion": "2024-01-22",
+    "Modulos": [
+      "DWES",
+      "PRG"
+    ]
+  },
+  {
+    "Título": "MDN Web Docs — documentación web",
+    "URL": "https://developer.mozilla.org/es/",
+    "Descripción": "Documentación de referencia de HTML, CSS, JavaScript y APIs web. El estándar de facto para desarrollo frontend.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "LGM-RECURSOS",
+      "DWEC-RECURSOS",
+      "DWES-RECURSOS",
+      "DIW-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "LGM",
+      "DWEC",
+      "DWES",
+      "DIW"
+    ]
+  },
+  {
+    "Título": "roadmap.sh — hojas de ruta de desarrollo",
+    "URL": "https://roadmap.sh/",
+    "Descripción": "Guías visuales (roadmaps) de aprendizaje para desarrollo web, backend, DevOps, IA, ciberseguridad y más.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-RECURSOS",
+      "DAW-RECURSOS",
+      "SI-RECURSOS",
+      "general-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG",
+      "DAW",
+      "SI",
+      "general"
+    ]
+  },
+  {
+    "Título": "Exercism — ejercicios de programación con mentoría",
+    "URL": "https://exercism.org/",
+    "Descripción": "Ejercicios prácticos de programación en decenas de lenguajes (Java, Python...) con mentoría y seguimiento.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-RETOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG"
+    ]
+  },
+  {
+    "Título": "LeetCode — retos algorítmicos",
+    "URL": "https://leetcode.com/",
+    "Descripción": "Plataforma de retos de algoritmos y estructuras de datos, muy usada para entrevistas técnicas.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-JUECES"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG"
+    ]
+  },
+  {
+    "Título": "SQLZoo — tutorial interactivo de SQL",
+    "URL": "https://sqlzoo.net/",
+    "Descripción": "Tutorial y ejercicios interactivos de SQL ejecutables en el navegador.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "GBD-RECURSOS",
+      "BDA-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "GBD",
+      "BDA"
+    ]
+  },
+  {
+    "Título": "dbdiagram.io — diagramas entidad-relación",
+    "URL": "https://dbdiagram.io/",
+    "Descripción": "Editor online de diagramas ER con DBML, ideal para diseñar bases de datos.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "GBD-RECURSOS",
+      "BDA-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "GBD",
+      "BDA"
+    ]
+  },
+  {
+    "Título": "Regex101 — probador de expresiones regulares",
+    "URL": "https://regex101.com/",
+    "Descripción": "Probador y depurador online de expresiones regulares en varios lenguajes.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-RECURSOS",
+      "LGM-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG",
+      "LGM"
+    ]
+  },
+  {
+    "Título": "DevDocs — documentación de APIs unificada",
+    "URL": "https://devdocs.io/",
+    "Descripción": "Documentación de APIs de desarrollo web reunida, con búsqueda y uso offline.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DAW-RECURSOS",
+      "DWEC-RECURSOS",
+      "DWES-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DAW",
+      "DWEC",
+      "DWES"
+    ]
+  },
+  {
+    "Título": "The Odin Project — currículo de desarrollo web",
+    "URL": "https://www.theodinproject.com/",
+    "Descripción": "Currículo gratuito y completo de desarrollo web full-stack.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DAW-CURSOS",
+      "DWEC-CURSOS",
+      "DWES-CURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DAW",
+      "DWEC",
+      "DWES"
+    ]
+  },
+  {
+    "Título": "Full Stack Open — curso de desarrollo web moderno",
+    "URL": "https://fullstackopen.com/es/",
+    "Descripción": "Curso gratuito de desarrollo web moderno (React, Node, GraphQL) de la Universidad de Helsinki, en español.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DWEC-CURSOS",
+      "DWES-CURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DWEC",
+      "DWES"
+    ]
+  },
+  {
+    "Título": "TryHackMe — ciberseguridad con labs guiados",
+    "URL": "https://tryhackme.com/",
+    "Descripción": "Plataforma de aprendizaje de ciberseguridad con laboratorios guiados y rutas de aprendizaje.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "SIN-CURSOS",
+      "ESPECIALIZACION-SEGURIDAD-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "SIN",
+      "ESPECIALIZACION"
+    ]
+  },
+  {
+    "Título": "Profesional Review — hardware en español",
+    "URL": "https://www.profesionalreview.com/",
+    "Descripción": "Análisis, guías y noticias de hardware y componentes informáticos en español.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "FHW-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "FHW"
+    ]
+  },
+  {
+    "Título": "Figma — diseño de interfaces y prototipado",
+    "URL": "https://www.figma.com/",
+    "Descripción": "Herramienta colaborativa en la nube para diseño de interfaces y prototipado.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DIW-RECURSOS",
+      "DI-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DIW",
+      "DI"
+    ]
+  },
+  {
+    "Título": "Tailwind CSS — framework CSS utilitario",
+    "URL": "https://tailwindcss.com/",
+    "Descripción": "Framework CSS utility-first para construir interfaces modernas y responsivas.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DIW-RECURSOS",
+      "DWEC-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DIW",
+      "DWEC"
+    ]
+  },
+  {
+    "Título": "Google Fonts — tipografías gratuitas",
+    "URL": "https://fonts.google.com/",
+    "Descripción": "Catálogo de fuentes tipográficas gratuitas para web.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DIW-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DIW"
+    ]
+  },
+  {
+    "Título": "Can I Use — compatibilidad entre navegadores",
+    "URL": "https://caniuse.com/",
+    "Descripción": "Tabla de compatibilidad de tecnologías web (HTML, CSS, JS) entre navegadores.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DWEC-RECURSOS",
+      "DIW-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DWEC",
+      "DIW"
+    ]
+  },
+  {
+    "Título": "W3C Validator — validación de HTML y CSS",
+    "URL": "https://validator.w3.org/",
+    "Descripción": "Validador oficial del W3C para HTML y CSS.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "LGM-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "LGM"
+    ]
+  },
+  {
+    "Título": "INCIBE — Instituto Nacional de Ciberseguridad",
+    "URL": "https://www.incibe.es/",
+    "Descripción": "Recursos, guías y avisos de ciberseguridad del instituto nacional español (empresas, menores y ciudadanía).",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "SIN-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "SIN"
+    ]
+  },
+  {
+    "Título": "TodoFP — portal oficial de Formación Profesional",
+    "URL": "https://www.todofp.es/",
+    "Descripción": "Portal oficial del Ministerio de Educación sobre Formación Profesional: ciclos, normativa y recursos.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "general-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "general"
+    ]
+  },
+  {
+    "Título": "OWASP Top 10 — riesgos de seguridad web",
+    "URL": "https://owasp.org/www-project-top-ten/",
+    "Descripción": "Referencia de los diez riesgos de seguridad más críticos en aplicaciones web.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DWES-RECURSOS",
+      "SIN-RECURSOS",
+      "ESPECIALIZACION-SEGURIDAD-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DWES",
+      "SIN",
+      "ESPECIALIZACION"
+    ]
+  },
+  {
+    "Título": "HackerRank — retos de programación",
+    "URL": "https://www.hackerrank.com/",
+    "Descripción": "Plataforma de retos de programación y evaluación técnica.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-JUECES"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG"
+    ]
+  },
+  {
+    "Título": "web.dev — buenas prácticas web (Google)",
+    "URL": "https://web.dev/",
+    "Descripción": "Guías de Google sobre rendimiento, accesibilidad y buenas prácticas web.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "DWEC-RECURSOS",
+      "DIW-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "DWEC",
+      "DIW"
+    ]
+  },
+  {
+    "Título": "Hugging Face Learn — cursos de IA",
+    "URL": "https://huggingface.co/learn",
+    "Descripción": "Cursos gratuitos de machine learning, NLP y agentes con Hugging Face.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "IA-CURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "IA"
+    ]
+  },
+  {
+    "Título": "FormacionIA-Agentes — repositorio (Sergi García)",
+    "URL": "https://github.com/sergarb1/FormacionIA-Agentes",
+    "Descripción": "Repositorio de formación sobre IA y agentes para docentes, por Sergi García.",
+    "Autor": "Sergi García",
+    "Github": "https://github.com/sergarb1",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "IA-CURSOS",
+      "general-CURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "IA",
+      "general"
+    ]
+  },
+  {
+    "Título": "FormacionIA-Productividad — repositorio (Sergi García)",
+    "URL": "https://github.com/sergarb1/FormacionIA-Productividad",
+    "Descripción": "Repositorio de formación sobre IA aplicada a la productividad, por Sergi García.",
+    "Autor": "Sergi García",
+    "Github": "https://github.com/sergarb1",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "IA-CURSOS",
+      "general-CURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "IA",
+      "general"
     ]
   }
 ]

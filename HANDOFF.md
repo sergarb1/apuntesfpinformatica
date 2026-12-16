@@ -4,9 +4,8 @@
 Directorio curado de recursos educativos para la familia FP Informática y Comunicaciones. SPA estática, sin servidor, sin registro, sin publicidad.
 
 ## Estado actual
-- Rama: `main`, HEAD `83361dd` (tras añadir SimuladorJava de Mara).
-- Commits de la sesión: `7244da9` (9 recursos) + `83361dd` (SimuladorJava).
-- `recursos.json`: **482 recursos**, ~300 KB, válido JSON (pendiente +1 con Protocol Explorer).
+- Rama: `main`.
+- `recursos.json`: **505 recursos**, ~305 KB, válido JSON.
 - Módulos cubiertos: DAM, DAW, ASIR, SMR, FPB, CE (Ciberseguridad/IA-BigData), ESO, Bachillerato, General, Virtualización, APIs.
 - Tipos: apuntes, recursos, cheatsheets, juegos, retos, cursos, libros, jueces, podcasts, concursos, herramientas de diseño.
 
@@ -38,33 +37,25 @@ Directorio curado de recursos educativos para la familia FP Informática y Comun
 ## Despliegue
 GitHub Actions despliega push a `main` en `apuntesfpinformatica.es` y `sergarb1.github.io/apuntesfpinformatica/`.
 
-## Recursos añadidos el 2026-12-16
-- SQLab — SQL interactivo (`sergarb1.github.io/sqlab/`) → GBD, BDA
-- Marimo Wasm Notebook (`molab.marimo.io/.../wigglystuff`) → PRG
-- Apuntes SO Notion (mistikedu) → ISO, SOM, SOR
-- PCLab simulador montaje PC → FHW, MME, MMSCI, SI
-- Calculadora RAID (It's FOSS) → ASO, ISO, SOM, SOR
-- Network Emulator → IMRT, PAR, RAL, SI
-- Containerlab → maquinas
-- Apuntes LMSGI (eloyfpinformatica) → LGM
-- Server Survival (pshenok) → ASO, ISO
-- SimuladorJava (Mara) → PRG
-- Protocol Explorer (`protocol-explorer-alpha.vercel.app`) → IMRT, PAR, RAL, SI
+## Recursos añadidos el 2026-12-16 (36 netos)
+Tanda 1: SQLab, Marimo Wasm, Notion SO (mistikedu), PCLab, Calculadora RAID, Network Emulator, Containerlab, Apuntes LMSGI (eloy), Server Survival, SimuladorJava (Mara), Protocol Explorer.
+Tanda 2: MDN, roadmap.sh, Exercism, LeetCode, SQLZoo, dbdiagram.io, Regex101, DevDocs, The Odin Project, Full Stack Open, TryHackMe, Profesional Review, Figma, Tailwind CSS, Google Fonts, Can I Use, W3C Validator, INCIBE, TodoFP, OWASP Top 10, HackerRank, web.dev, Hugging Face Learn, FormacionIA-Agentes (GitHub), FormacionIA-Productividad (GitHub).
 
 ## Incidencias conocidas
 - `https://molab.marimo.io/github/koaning/https://sergar` → **ROTO/truncado** (doble esquema), descartado.
-- **Duplicados preexistentes** en `recursos.json` (revisar; NO son de esta sesión):
-  - `https://javascript.espaciolatino.com/` — 2 entradas ("JS desde cero" y "Crea tu web: Javascript básico").
-  - `https://victorponz.github.io/` — 2 entradas (Symfony/DWES y Java/PRG).
-  - `https://manu-perez-alfonso.github.io/modulos/01-Servidor/` — 2 entradas a la MISMA URL (DWES y DAW); el de DAW parece mal etiquetado (la ruta `01-Servidor` es de DWES).
+- Duplicados preexistentes limpiados el 2026-12-16:
+  - `javascript.espaciolatino.com` → fusionado en "JS desde cero".
+  - `victorponz.github.io` → fusionado en una entrada (Symfony/DWES + Java/PRG).
+  - `manu-perez-alfonso.../01-Servidor/` → eliminada la entrada DAW mal etiquetada (se mantiene DWES).
+- Tags heredados con tipo no estándar (preexistentes, no tocados): `apis-PUBLICAS`, `maquinas-Y-CONTENEDORES`, `hosting-GRATUITO`.
 - `rtk` **no está instalado** en este equipo; los comandos con prefijo `rtk` fallan. Usar comandos normales.
 
 ## Contexto de la última sesión (chat)
 - Java PRG (DAM/DAW): 8 h/semana. Consejo docente: mejor menos bien aprendido que más mal.
-- Formación IA-agentes: https://sergarb1.github.io/FormacionIA-Agentes/ (ya en recursos.json).
-- Plantilla apuntes estáticos: https://github.com/GGEdu/EduPress (Obsidian + Digital Garden + Vercel). Alternativas comentadas: MkDocs, Astro+Starlight, GitBook, Notion.
+- Formación IA-agentes: https://sergarb1.github.io/FormacionIA-Agentes/ (ya en recursos.json como FormacionIADocentes) y repos https://github.com/sergarb1/FormacionIA-Agentes y https://github.com/sergarb1/FormacionIA-Productividad (añadidos).
+- Plantilla apuntes estáticos: https://github.com/GGEdu/EduPress (Obsidian + Digital Garden + Vercel). Alternativas: MkDocs, Astro+Starlight, GitBook, Notion.
 
 ## Próximos pasos sugeridos
-1. Revisar los 3 duplicados preexistentes y fusionar/corregir URL (especialmente el de manu-perez DAW).
-2. Si el conteo crece mucho, actualizar el badge "467+" del README.
+1. Si el conteo crece mucho, actualizar el badge "467+" del README.
+2. Opcional: normalizar los tags heredados con tipo no estándar (apis-PUBLICAS, maquinas-Y-CONTENEDORES, hosting-GRATUITO).
 3. Mantener `recursos.json` como única fuente de verdad; no commitear JS (va por CDN).

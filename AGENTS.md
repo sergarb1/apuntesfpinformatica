@@ -41,7 +41,7 @@ rtk gh pr view <n>      rtk gh run list         rtk gh issue list
 
 ## Structure
 - `index.html` — Vue 3 SPA (CDN) + Tailwind CSS 3.4 (CDN) + Lucide Icons (CDN). No build step, no package manager. Abre directamente en el navegador. Vue app en bloque `<script>` final (líneas ~254-508).
-- `recursos.json` — Base de datos de recursos (~300 KB, 483 recursos). Fuente de verdad de la UI. Ruta: repo raíz.
+- `recursos.json` — Base de datos de recursos (~305 KB, 505 recursos). Fuente de verdad de la UI. Ruta: repo raíz.
 - `logo.png`, `favicon.*`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` — assets estáticos.
 - `vendor/` — fallbacks locales de CDN (Vue, Lucide, Tailwind).
 - `README.md` — documentación del proyecto.
@@ -75,14 +75,13 @@ Edita `index.html`. Los datos se cargan con `fetch("recursos.json")` en `onMount
 - pclab.eniun.com, https://mara1978-val.github.io/SimuladorJava/ (ya añadidos 2026-12-16)
 - Plantilla apuntes: https://github.com/GGEdu/EduPress (Obsidian + Digital Garden + Vercel); alternativas MkDocs, Astro+Starlight, GitBook, Notion.
 
-## Recursos añadidos el 2026-12-16 (11)
-SQLab, Marimo Wasm, Notion SO (mistikedu), PCLab, Calculadora RAID, Network Emulator, Containerlab, Apuntes LMSGI (eloy), Server Survival, SimuladorJava (Mara) y Protocol Explorer.
+## Recursos añadidos el 2026-12-16 (36 netos · total 505)
+- Tanda 1 (11): SQLab, Marimo Wasm, Notion SO (mistikedu), PCLab, Calculadora RAID, Network Emulator, Containerlab, Apuntes LMSGI (eloy), Server Survival, SimuladorJava (Mara), Protocol Explorer.
+- Tanda 2 (25): MDN, roadmap.sh, Exercism, LeetCode, SQLZoo, dbdiagram.io, Regex101, DevDocs, The Odin Project, Full Stack Open, TryHackMe, Profesional Review, Figma, Tailwind CSS, Google Fonts, Can I Use, W3C Validator, INCIBE, TodoFP, OWASP Top 10, HackerRank, web.dev, Hugging Face Learn, FormacionIA-Agentes (GitHub), FormacionIA-Productividad (GitHub).
 
 ## Pendiente / incidencias conocidas
 - https://molab.marimo.io/github/koaning/https://sergar → **ROTO/truncado** (doble esquema), descartado.
-- Duplicados preexistentes en `recursos.json` (revisar, NO de esta sesión):
-  - https://javascript.espaciolatino.com/ (2 entradas)
-  - https://victorponz.github.io/ (2 entradas: Symfony/DWES y Java/PRG)
-  - https://manu-perez-alfonso.github.io/modulos/01-Servidor/ (2 entradas: DWES y DAW a la misma URL; DAW mal etiquetado)
+- Duplicados preexistentes LIMPIADOS el 2026-12-16: fusionados/purgados javascript.espaciolatino.com, victorponz.github.io y manu-perez-alfonso.../01-Servidor (DAW mal etiquetado, eliminado).
+- Tags heredados con tipo no estándar (preexistentes, no tocados): apis-PUBLICAS, maquinas-Y-CONTENEDORES, hosting-GRATUITO.
 - `rtk` NO está instalado en este equipo; los comandos con prefijo `rtk` fallan. Usar comandos normales.
 <!-- /headroom:project-instructions -->
