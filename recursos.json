@@ -9558,5 +9558,27 @@
     "Modulos": [
       "PRG"
     ]
+  },
+  {
+    "Título": "Protocol Explorer — Visualizador de protocolos de Internet",
+    "URL": "https://protocol-explorer-alpha.vercel.app/",
+    "Descripción": "Visualizador interactivo de protocolos de Internet (TCP/IP, DNS, HTTP, TLS...). Muestra el encabezado y el flujo de cada protocolo de forma gráfica. Ideal para redes y sistemas.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "IMRT-RECURSOS",
+      "PAR-RECURSOS",
+      "RAL-RECURSOS",
+      "SI-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "IMRT",
+      "PAR",
+      "RAL",
+      "SI"
+    ]
   }
 ]

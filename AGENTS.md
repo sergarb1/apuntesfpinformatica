@@ -41,7 +41,7 @@ rtk gh pr view <n>      rtk gh run list         rtk gh issue list
 
 ## Structure
 - `index.html` — Vue 3 SPA (CDN) + Tailwind CSS 3.4 (CDN) + Lucide Icons (CDN). No build step, no package manager. Abre directamente en el navegador. Vue app en bloque `<script>` final (líneas ~254-508).
-- `recursos.json` — Base de datos de recursos (~294 KB, 472 recursos). Fuente de verdad de la UI. Ruta: repo raíz.
+- `recursos.json` — Base de datos de recursos (~300 KB, 483 recursos). Fuente de verdad de la UI. Ruta: repo raíz.
 - `logo.png`, `favicon.*`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` — assets estáticos.
 - `vendor/` — fallbacks locales de CDN (Vue, Lucide, Tailwind).
 - `README.md` — documentación del proyecto.
@@ -69,24 +69,20 @@ Edita `index.html`. Los datos se cargan con `fetch("recursos.json")` en `onMount
 ### Validate JSON
 `python3 -m json.tool recursos.json > /dev/null`
 
-## Context from latest session (chat / update pendiente)
+## Context from latest session (chat / update 2026-12-16)
 - Java (PRG, DAM/DAW): 8 h/semana. Consejo: mejor menos bien aprendido que más mal.
-- Formación IA-agentes: https://sergarb1.github.io/FormacionIA-Agentes/
-- protocol-explorer-alpha.vercel.app (visual protocolos Internet)
-- pclab.eniun.com (simulador montaje PC, compartido por Andrea L.)
-- https://mara1978-val.github.io/SimuladorJava/
+- Formación IA-agentes: https://sergarb1.github.io/FormacionIA-Agentes/ (ya en recursos.json)
+- pclab.eniun.com, https://mara1978-val.github.io/SimuladorJava/ (ya añadidos 2026-12-16)
 - Plantilla apuntes: https://github.com/GGEdu/EduPress (Obsidian + Digital Garden + Vercel); alternativas MkDocs, Astro+Starlight, GitBook, Notion.
 
-## Candidate resources to review / add (de última actualización)
-Revisar cada URL antes de añadir a `recursos.json` con etiquetas {MODULO}-{TIPO}:
-- https://molab.marimo.io/github/koaning/https://sergar → **ROTO/truncado** (doble esquema), revisar
-- https://sergarb1.github.io/sqlab/ → SQLab (SQL)
-- https://molab.marimo.io/github/koaning/wigglystuff/blob/main/demos/tangle_latex.py/wasm?utm_source=instagram → marimo wasm notebook
-- https://mistikedu.notion.site/Sistemas-Operativos-... → Notion: apuntes Sistemas Operativos
-- https://pclab.eniun.com/ → simulador montaje PC
-- https://itsfoss.com/tools/raid-calculator/ → calculadora RAID
-- https://network-emulator.io/ → emulador de redes
-- containerlab.net → containerlab
-- https://eloyfpinformatica.github.io/LMSGI/ → apuntes LMSGI
-- https://pshenok.github.io/server-survival/ → server-survival
+## Recursos añadidos el 2026-12-16 (11)
+SQLab, Marimo Wasm, Notion SO (mistikedu), PCLab, Calculadora RAID, Network Emulator, Containerlab, Apuntes LMSGI (eloy), Server Survival, SimuladorJava (Mara) y Protocol Explorer.
+
+## Pendiente / incidencias conocidas
+- https://molab.marimo.io/github/koaning/https://sergar → **ROTO/truncado** (doble esquema), descartado.
+- Duplicados preexistentes en `recursos.json` (revisar, NO de esta sesión):
+  - https://javascript.espaciolatino.com/ (2 entradas)
+  - https://victorponz.github.io/ (2 entradas: Symfony/DWES y Java/PRG)
+  - https://manu-perez-alfonso.github.io/modulos/01-Servidor/ (2 entradas: DWES y DAW a la misma URL; DAW mal etiquetado)
+- `rtk` NO está instalado en este equipo; los comandos con prefijo `rtk` fallan. Usar comandos normales.
 <!-- /headroom:project-instructions -->
