@@ -9542,5 +9542,21 @@
       "ASO",
       "ISO"
     ]
+  },
+  {
+    "Título": "SimuladorJava — Mara",
+    "URL": "https://mara1978-val.github.io/SimuladorJava/",
+    "Descripción": "Simulador interactivo para aprender y practicar Java desde el navegador, compartido por Mara (mara1978-val). Ideal para el módulo de Programación de DAM/DAW.",
+    "Autor": "",
+    "Github": "https://github.com/mara1978-val",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG"
+    ]
   }
 ]
