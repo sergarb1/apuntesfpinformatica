@@ -9245,7 +9245,7 @@
       "PRG-CURSOS",
       "general-CURSOS"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "PRG",
       "general"
@@ -9263,7 +9263,7 @@
       "PRG-JUECES",
       "general-JUECES"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "PRG",
       "general"
@@ -9283,7 +9283,7 @@
       "LGM-RECURSOS",
       "general-RECURSOS"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "DIW",
       "DWEC",
@@ -9302,7 +9302,7 @@
     "Etiquetas": [
       "general-RECURSOS"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "general"
     ]
@@ -9318,7 +9318,7 @@
     "Etiquetas": [
       "PRG-APUNTES"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "PRG"
     ]
@@ -9334,7 +9334,7 @@
     "Etiquetas": [
       "PSP-APUNTES"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "PSP"
     ]
@@ -9350,7 +9350,7 @@
     "Etiquetas": [
       "PAR-APUNTES"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "PAR"
     ]
@@ -9367,10 +9367,180 @@
       "DAW-APUNTES",
       "general-APUNTES"
     ],
-    "FechaPublicacion": "2026-07-09",
+    "FechaPublicacion": "2026-12-16",
     "Modulos": [
       "DAW",
       "general"
+    ]
+  },
+  {
+    "Título": "SQLab — SQL interactivo en el navegador",
+    "URL": "https://sergarb1.github.io/sqlab/",
+    "Descripción": "Plataforma interactiva para aprender y practicar SQL directamente desde el navegador, sin instalar nada. Ideal para los módulos de Bases de Datos.",
+    "Autor": "Sergi García",
+    "Github": "https://github.com/sergarb1",
+    "Twitter": "https://twitter.com/sergarb1",
+    "Licencia": "",
+    "Etiquetas": [
+      "GBD-RECURSOS",
+      "BDA-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "GBD",
+      "BDA"
+    ]
+  },
+  {
+    "Título": "Marimo Wasm Notebook — Tangle LaTeX",
+    "URL": "https://molab.marimo.io/github/koaning/wigglystuff/blob/main/demos/tangle_latex.py/wasm?utm_source=instagram",
+    "Descripción": "Notebook ejecutable en el navegador (WebAssembly) de marimo con ejemplos de tangle y LaTeX. Útil para enseñanza de programación y matemáticas.",
+    "Autor": "",
+    "Github": "https://github.com/koaning",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "PRG-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "PRG"
+    ]
+  },
+  {
+    "Título": "Apuntes Sistemas Operativos — Notion (mistikedu)",
+    "URL": "https://mistikedu.notion.site/Sistemas-Operativos-a973fac216ef4d26902b28dd1c06c8b5?source=copy_link",
+    "Descripción": "Apuntes de Sistemas Operativos (Windows, Linux, Windows Server...) en Notion, compartidos por Luis Solsona. Recomienda alojar imágenes y multimedia fuera de GitHub por límite de espacio.",
+    "Autor": "Luis Solsona",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "ISO-APUNTES-OTROS",
+      "SOM-APUNTES-OTROS",
+      "SOR-APUNTES-OTROS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "ISO",
+      "SOM",
+      "SOR"
+    ]
+  },
+  {
+    "Título": "PCLab — Simulador de montaje de ordenadores",
+    "URL": "https://pclab.eniun.com/",
+    "Descripción": "Simulador virtual para aprender y practicar el montaje de equipos informáticos. Incluye prácticas interactivas y certificados descargables. Gratuito.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "FHW-RECURSOS",
+      "MME-RECURSOS",
+      "MMSCI-RECURSOS",
+      "SI-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "FHW",
+      "MME",
+      "MMSCI",
+      "SI"
+    ]
+  },
+  {
+    "Título": "Calculadora RAID — It's FOSS",
+    "URL": "https://itsfoss.com/tools/raid-calculator/",
+    "Descripción": "Calculadora online de configuraciones RAID para calcular capacidad, redundancia y rendimiento de arrays de discos.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "ASO-RECURSOS",
+      "ISO-RECURSOS",
+      "SOM-RECURSOS",
+      "SOR-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "ASO",
+      "ISO",
+      "SOM",
+      "SOR"
+    ]
+  },
+  {
+    "Título": "Network Emulator — Emulador de redes",
+    "URL": "https://network-emulator.io/",
+    "Descripción": "Emulador de redes para practicar topologías, enrutamiento y comportamiento de redes informáticas desde el navegador.",
+    "Autor": "",
+    "Github": "",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "IMRT-RECURSOS",
+      "PAR-RECURSOS",
+      "RAL-RECURSOS",
+      "SI-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "IMRT",
+      "PAR",
+      "RAL",
+      "SI"
+    ]
+  },
+  {
+    "Título": "Containerlab — Laboratorios de contenedores",
+    "URL": "https://containerlab.net/",
+    "Descripción": "Herramienta para crear laboratorios de red con contenedores (Docker) y dispositivos de red virtualizados. Ideal para practicar redes y virtualización.",
+    "Autor": "",
+    "Github": "https://github.com/srl-labs/containerlab",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "MAQUINAS-Y-CONTENEDORES"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "maquinas"
+    ]
+  },
+  {
+    "Título": "Apuntes LMSGI — eloyfpinformatica",
+    "URL": "https://eloyfpinformatica.github.io/LMSGI/",
+    "Descripción": "Apuntes del módulo Lenguajes de Marcas y Sistemas de Gestión de la Información (LMSGI).",
+    "Autor": "Eloy",
+    "Github": "https://github.com/eloyfpinformatica",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "LGM-APUNTES"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "LGM"
+    ]
+  },
+  {
+    "Título": "Server Survival — pshenok",
+    "URL": "https://pshenok.github.io/server-survival/",
+    "Descripción": "Recurso de supervivencia de servidores: guías prácticas para administración y mantenimiento de servidores Linux.",
+    "Autor": "",
+    "Github": "https://github.com/pshenok",
+    "Twitter": "",
+    "Licencia": "",
+    "Etiquetas": [
+      "ASO-RECURSOS",
+      "ISO-RECURSOS"
+    ],
+    "FechaPublicacion": "2026-12-16",
+    "Modulos": [
+      "ASO",
+      "ISO"
     ]
   }
 ]
