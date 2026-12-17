@@ -9429,7 +9429,7 @@
   },
   {
     "Título": "Containerlab — Laboratorios de contenedores",
-    "URL": "https://containerlab.net/",
+    "URL": "https://containerlab.dev/",
     "Descripción": "Herramienta para crear laboratorios de red con contenedores (Docker) y dispositivos de red virtualizados. Ideal para practicar redes y virtualización.",
     "Autor": "",
     "Github": "https://github.com/srl-labs/containerlab",
